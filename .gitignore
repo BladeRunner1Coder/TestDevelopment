@@ -1,0 +1,8 @@
+.venv
+.idea
+.pytest_cache
+__pycache__/
+yandex_chrome_profile
+.env
+loginYandexPassport.py
+test_loginYandexPassport.py
